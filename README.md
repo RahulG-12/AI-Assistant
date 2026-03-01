@@ -58,7 +58,7 @@ langgraph-assistant/
 
 ## 🎥 Demo
 
-🔗 Video Demo: YOUR_VIDEO_LINK
+🔗 Video Demo: https://drive.google.com/drive/folders/1Rcs5FhaynGVoh0GQBg6EEpnndwVU-AJV?usp=sharing
 
 ---
 
